@@ -1,0 +1,192 @@
+/* Translation Configuration Panel Styles */
+
+.translation-config-section {
+    margin-top: var(--spacing-xl);
+}
+
+.config-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.config-item {
+    padding: var(--spacing-md);
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    transition: all var(--transition-normal);
+    cursor: pointer;
+}
+
+.config-item:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+}
+
+.config-item.active {
+    border-color: var(--color-primary);
+    background: rgba(212, 175, 55, 0.1);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.config-item-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-sm);
+}
+
+.config-item-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.config-item-title .check-icon {
+    color: var(--color-primary);
+}
+
+.config-item-details {
+    font-size: var(--font-size-small);
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-xs);
+}
+
+.config-item-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.icon-button {
+    padding: var(--spacing-xs);
+    background: transparent;
+    border: none;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    border-radius: var(--border-radius);
+    transition: all var(--transition-fast);
+}
+
+.icon-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-primary);
+}
+
+.icon-button.delete:hover {
+    color: var(--color-warning);
+}
+
+.config-form {
+    background: rgba(0, 0, 0, 0.2);
+    padding: var(--spacing-lg);
+    border-radius: var(--border-radius);
+    border: 2px solid var(--color-border);
+}
+
+.form-group {
+    margin-bottom: var(--spacing-md);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: var(--font-size-medium);
+}
+
+.form-input,
+.form-select {
+    width: 100%;
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    color: var(--color-text);
+    font-size: var(--font-size-medium);
+    transition: all var(--transition-normal);
+}
+
+.form-input:focus,
+.form-select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.form-input::placeholder {
+    color: var(--color-text-secondary);
+    opacity: 0.5;
+}
+
+.form-input[type="password"] {
+    font-family: 'Courier New', monospace;
+}
+
+.form-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.form-actions button {
+    flex: 1;
+}
+
+.add-config-button {
+    width: 100%;
+    padding: var(--spacing-md);
+    background: transparent;
+    border: 2px dashed var(--color-border);
+    border-radius: var(--border-radius);
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-medium);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    display: flex;
+    align-items: center;
+    justify-center;
+    gap: var(--spacing-sm);
+}
+
+.add-config-button:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.platform-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: rgba(212, 175, 55, 0.2);
+    border-radius: 4px;
+    font-size: var(--font-size-small);
+    color: var(--color-accent);
+    font-weight: 600;
+}
+
+.model-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    background: rgba(33, 150, 243, 0.2);
+    border-radius: 4px;
+    font-size: var(--font-size-small);
+    color: #2196F3;
+    font-weight: 600;
+}
+
+.empty-configs {
+    text-align: center;
+    padding: var(--spacing-xxl);
+    color: var(--color-text-secondary);
+}
+
+.empty-configs-icon {
+    font-size: 48px;
+    margin-bottom: var(--spacing-md);
+    opacity: 0.5;
+}

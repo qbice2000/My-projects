@@ -1,0 +1,145 @@
+/* VocabularyList styles - Hearthstone inspired */
+
+.vocabulary-list {
+    margin-bottom: var(--spacing-xl);
+}
+
+.vocabulary-list h2 {
+    margin-bottom: var(--spacing-md);
+}
+
+.vocab-intro {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xl);
+    font-size: var(--font-size-medium);
+}
+
+.vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.vocab-card {
+    background: linear-gradient(135deg, #F5DEB3 0%, #D2B48C 100%);
+    /* Wheat to Tan */
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    transition: all var(--transition-normal);
+    border: 3px solid var(--color-border-bronze);
+    box-shadow: var(--shadow-md);
+}
+
+.vocab-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--color-primary);
+}
+
+.vocab-card.highlighted {
+    border-color: var(--color-accent);
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    animation: bounce 0.5s ease;
+}
+
+.vocab-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--spacing-md);
+    gap: var(--spacing-sm);
+}
+
+.vocab-word-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.vocab-word {
+    font-size: var(--font-size-xlarge);
+    font-weight: 700;
+    color: var(--color-secondary);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.vocab-phonetic {
+    font-size: var(--font-size-medium);
+    color: #5D4037;
+    /* Dark brown */
+    font-style: italic;
+}
+
+.vocab-pos {
+    background: var(--gradient-primary);
+    color: white;
+    padding: var(--spacing-xs) var(--spacing-md);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-small);
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.vocab-definition {
+    font-size: var(--font-size-medium);
+    line-height: 1.6;
+    margin-bottom: var(--spacing-md);
+    color: #2C1810;
+    /* Dark brown text for readability */
+    font-weight: 500;
+}
+
+.vocab-example {
+    background: rgba(255, 255, 255, 0.7);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--spacing-md);
+    font-size: var(--font-size-small);
+    font-style: italic;
+    color: #3E2723;
+    border: 1px solid var(--color-border-bronze);
+}
+
+.vocab-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-lg);
+}
+
+.difficulty-badge {
+    font-size: var(--font-size-medium);
+    font-weight: 600;
+    color: #FF8C00;
+    /* Dark Orange */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.vocab-footer button {
+    font-size: var(--font-size-medium);
+    padding: var(--spacing-sm) var(--spacing-lg);
+}
+
+.no-vocab {
+    text-align: center;
+    padding: var(--spacing-xxl);
+    font-size: var(--font-size-large);
+    color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px) {
+    .vocab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vocab-footer {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .vocab-footer button {
+        width: 100%;
+    }
+}

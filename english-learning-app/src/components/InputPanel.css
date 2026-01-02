@@ -1,0 +1,205 @@
+/* InputPanel styles - Hearthstone inspired */
+
+.input-panel {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hearthstone-card {
+    background: linear-gradient(135deg, #6B4423 0%, #3E2723 100%);
+    border: 4px solid #D4AF37;
+    border-radius: 16px;
+    padding: var(--spacing-xl);
+    box-shadow:
+        0 8px 16px rgba(0, 0, 0, 0.6),
+        inset 0 2px 4px rgba(212, 175, 55, 0.3);
+    position: relative;
+}
+
+.hearthstone-card::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(135deg, #FFD700 0%, #8B6914 100%);
+    border-radius: 18px;
+    z-index: -1;
+    opacity: 0.3;
+}
+
+.input-panel h2 {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    color: #FFD700;
+    text-shadow:
+        2px 2px 4px rgba(0, 0, 0, 0.8),
+        0 0 10px rgba(255, 215, 0, 0.5);
+    font-family: 'Georgia', serif;
+}
+
+.mode-selector {
+    display: flex;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.hs-button {
+    flex: 1;
+    font-size: var(--font-size-large);
+    font-weight: 700;
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: linear-gradient(135deg, #8B4513 0%, #5D4037 100%);
+    color: #FFF8DC;
+    border: 3px solid #CD7F32;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.4),
+        inset 0 2px 4px rgba(255, 255, 255, 0.1);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    font-family: 'Georgia', serif;
+}
+
+.hs-button:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 6px 12px rgba(0, 0, 0, 0.6),
+        inset 0 2px 4px rgba(255, 255, 255, 0.2);
+    border-color: #D4AF37;
+}
+
+.hs-button.active {
+    background: linear-gradient(135deg, #D4AF37 0%, #8B6914 100%);
+    border-color: #FFD700;
+    box-shadow:
+        0 6px 12px rgba(0, 0, 0, 0.6),
+        0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.hs-button:active {
+    transform: translateY(0);
+}
+
+.hs-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.input-area {
+    margin-bottom: var(--spacing-lg);
+}
+
+.input-area label {
+    display: block;
+    font-size: var(--font-size-large);
+    font-weight: 600;
+    color: #D4AF37;
+    margin-bottom: var(--spacing-sm);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    font-family: 'Georgia', serif;
+}
+
+.file-input {
+    text-align: center;
+}
+
+.upload-button {
+    width: 100%;
+    margin-bottom: var(--spacing-md);
+    font-size: var(--font-size-xlarge);
+}
+
+.manual-input textarea {
+    width: 100%;
+    min-height: 200px;
+    font-size: var(--font-size-large);
+    padding: var(--spacing-md);
+    background: rgba(44, 24, 16, 0.6);
+    color: #FFF8DC;
+    border: 3px solid #8B4513;
+    border-radius: 8px;
+    font-family: 'Georgia', serif;
+    resize: vertical;
+}
+
+.manual-input textarea:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.hint {
+    font-size: var(--font-size-small);
+    color: #D4A574;
+    margin-top: var(--spacing-sm);
+    font-style: italic;
+    text-align: center;
+}
+
+.error-message {
+    background: linear-gradient(135deg, #CD5C5C 0%, #8B0000 100%);
+    color: white;
+    padding: var(--spacing-md);
+    border-radius: 8px;
+    border: 2px solid #FF6347;
+    margin-bottom: var(--spacing-lg);
+    font-size: var(--font-size-medium);
+    font-weight: 600;
+    text-align: center;
+    animation: slideIn 0.3s ease;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.submit-button {
+    width: 100%;
+    font-size: var(--font-size-xlarge);
+    padding: var(--spacing-lg);
+    background: linear-gradient(135deg, #228B22 0%, #006400 100%);
+    border-color: #32CD32;
+}
+
+.submit-button:hover {
+    background: linear-gradient(135deg, #32CD32 0%, #228B22 100%);
+}
+
+.spinner {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-10px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .mode-selector {
+        flex-direction: column;
+    }
+}
